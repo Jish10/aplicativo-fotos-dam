@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Camera e Galeria",
+    "slug": "camera-galeria",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {},
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "A aplicação precisa de acesso às fotografias para poderes escolher imagens da galeria.",
+          "cameraPermission": "A aplicação precisa de acesso à câmara para poderes tirar fotografias.",
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}
